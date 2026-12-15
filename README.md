@@ -5,7 +5,7 @@
 </div>
 
 <div align="center">
-  <h1>Hi 👋, I'm Ken </h1>
+  <h1>Hi, I'm Ken </h1>
   <p><strong>Android App Developer ⚡ Web Specialist 🌐 Full Stack Developer</strong></p>
 </div>
 
