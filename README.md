@@ -3,7 +3,7 @@
 </div>
 <div align="center">
  
-# Hi, I'm Ken 👋
+# Hi, I'm Ken
  
 **Full Stack Developer · Android (Kotlin) · Web (Angular)**
  
