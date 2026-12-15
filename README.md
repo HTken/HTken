@@ -1,3 +1,7 @@
+<img width="2560" height="1440" alt="BANNER2" src="https://github.com/user-attachments/assets/007c6f0c-3035-4367-a983-937a33399d8c" />
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/007c6f0c-3035-4367-a983-937a33399d8c" width="100%">
+</div>
 <div align="center">
  
 # Hi, I'm Ken 👋
