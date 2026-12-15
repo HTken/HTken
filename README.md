@@ -1,74 +1,82 @@
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
+README
+ · MD
 <div align="center">
-  <img src="white cat.jpg" width="100%" alt="Banner Ken">
+ 
+# Hi, I'm Ken 👋
+ 
+**Full Stack Developer · Android (Kotlin) · Web (Angular)**
+ 
+Independent developer building mobile and web apps, from the interface to the database.
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/htken/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:htken58@gmail.com)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/912484674419458079)
+ 
 </div>
-
-<div align="center">
-  <h1>Hi, I'm Ken </h1>
-  <p><strong>Android App Developer ⚡ Web Specialist 🌐 Full Stack Developer</strong></p>
-</div>
-
-### 🚀 About Me
-- 📱 Mobile App Developer specializing in **Kotlin**.
-- 🏗️ Full Stack Developer: **Angular + Node.js + Firebase** for web projects.
-- 🛠️ Experienced in: **MongoDB, React, Laravel, Java, and Python**.
-- 🎨 Design enthusiast with a focus on detail using **Tailwind CSS**.
-- 🖋️ Freelance / Independent Developer.
-
+ 
 ---
-
+ 
+## 🚀 About me
+ 
+- 📱 Mobile developer focused on **Kotlin** (Android).
+- 🌐 Full stack on the web: **Angular**, **Node.js**, **Firebase** and **Java / Spring Boot**.
+- 🎨 Care for UI details, using **Tailwind CSS**.
+- 💼 Freelance developer, open to new projects.
+ 
+## 🔨 Currently building
+ 
+**YUZU**: a multi-tenant SaaS for restaurants (orders, cashier, kitchen, inventory and reports) with subscription plans.
+Stack: Angular · Spring Boot · MySQL · Docker.
+ 
+<!--
+## ⭐ Featured projects
+ 
+- [Project name](https://github.com/HTken/REPO-NAME): one line about what it does and the stack used.
+- [Project name](https://github.com/HTken/REPO-NAME): one line about what it does and the stack used.
+-->
+ 
+## 🧰 Tech stack
+ 
+**Mobile**
+ 
+<img src="https://skillicons.dev/icons?i=kotlin,firebase" alt="Mobile technologies" />
+ 
+**Frontend**
+ 
+<img src="https://skillicons.dev/icons?i=angular,react,ts,js,html,css,tailwind" alt="Frontend technologies" />
+ 
+**Backend**
+ 
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,laravel,py" alt="Backend technologies" />
+ 
+**Databases**
+ 
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase" alt="Database technologies" />
+ 
+**Tools**
+ 
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman" alt="Development tools" />
+ 
+## 📊 GitHub stats
+ 
 <div align="center">
-  <h2>Technologies That I Know 👨🏻‍💻</h2>
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=HTken&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark">
+  <img alt="Ken's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=HTken&amp;show_icons=true&amp;hide_border=true&amp;theme=default" height="165">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=HTken&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark">
+  <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HTken&amp;layout=compact&amp;hide_border=true&amp;theme=default" height="165">
+</picture>
+ 
 </div>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=kotlin,angular,nodejs,firebase,mongodb,react,laravel,java,py,tailwind,js,html,css,git,github,vscode,mysql,postman,postgres&perline=10" />
-  </a>
-</p>
-
+ 
 ---
-
+ 
 <div align="center">
-  <h2>My GitHub Stats 📊</h2>
+ 
+**Have a project in mind? Let's talk.** 🤝
+ 
 </div>
-
-<p align="center">
-<table align="center">
-<tr>
-<td width="50%" align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HTken&theme=dark&show_icons=true&count_private=true" />
-  <br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HTken&theme=dark" /> 
-</td>
-<td width="50%" align="center">
-  <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=HTken&theme=dark&layout=compact"/>
-</td>
-</tr>
-</table>
-</p>
-
----
-
-<div align="center">
-  <h2>Connect With Me 🤝</h2>
-</div>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/htken/" target="blank">
-    <img align="center" src="https://user-images.githubusercontent.com/88904952/234979284-68c11d7f-1acc-4f0c-ac78-044e1037d7b0.png" alt="linkedin" height="50" width="50" />
-  </a>
-  <a href="https://discordapp.com/users/912484674419458079" target="blank">
-    <img align="center" src="https://user-images.githubusercontent.com/88904952/234982627-019fd336-6248-453c-9b05-97c13fd1d207.png" alt="discord" height="50" width="50" />
-  </a>
-  <a href="htken58@gmail.com">
-    <img align="center" src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" alt="email" height="50" width="50" />
-  </a>
-</p>
-
-<div align="center">
-  <img src="https://visitcount.itsvg.in/api?id=HTken&icon=3&color=6" />
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
