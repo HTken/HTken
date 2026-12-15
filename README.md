@@ -1,6 +1,3 @@
-
-README
- · MD
 <div align="center">
  
 # Hi, I'm Ken 👋
